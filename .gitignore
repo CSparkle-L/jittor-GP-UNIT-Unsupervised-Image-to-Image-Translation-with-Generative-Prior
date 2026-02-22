@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pth*.pt
+*.pkl
+*.ckpt
+*.npz
+datasets/
+data/
+checkpoint/
+checkpoints/
+generated_images/
+results/
+logs/
+.cache/
+runs/
+wandb/
